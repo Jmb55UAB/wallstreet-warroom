@@ -1,11 +1,11 @@
 {
-  "updated": "LIVE 11/30, 10:17 PM ET (auto)",
+  "updated": "LIVE 12/02, 06:23 AM ET (auto)",
   "account": {
-    "value": "403.83",
+    "value": "410.90",
     "cash": "113.45",
     "bp": "113.45",
     "realized": "+73",
-    "wk1": "-19.2%"
+    "wk1": "-17.8%"
   },
   "positions": [
     {
@@ -13,8 +13,8 @@
       "sym": "INTC",
       "qty": "0.4376",
       "avg": "114.25",
-      "last": "59.20",
-      "pl": "-48.2%",
+      "last": "62.54",
+      "pl": "-45.3%",
       "cls": "down"
     },
     {
@@ -22,8 +22,8 @@
       "sym": "HOOD",
       "qty": "0.2883",
       "avg": "86.72",
-      "last": "69.31",
-      "pl": "-20.1%",
+      "last": "73.83",
+      "pl": "-14.9%",
       "cls": "down"
     },
     {
@@ -31,8 +31,8 @@
       "sym": "NU",
       "qty": "2.5210",
       "avg": "11.90",
-      "last": "12.97",
-      "pl": "+9.0%",
+      "last": "12.90",
+      "pl": "+8.4%",
       "cls": "up"
     },
     {
@@ -40,8 +40,8 @@
       "sym": "RGTI",
       "qty": "1.9418",
       "avg": "20.60",
-      "last": "8.91",
-      "pl": "-56.7%",
+      "last": "9.92",
+      "pl": "-51.8%",
       "cls": "down"
     },
     {
@@ -49,8 +49,8 @@
       "sym": "SOFI",
       "qty": "2.4287",
       "avg": "16.47",
-      "last": "13.48",
-      "pl": "-18.2%",
+      "last": "13.85",
+      "pl": "-15.9%",
       "cls": "down"
     },
     {
@@ -58,17 +58,17 @@
       "sym": "SPY",
       "qty": "0.1018",
       "avg": "736.41",
-      "last": "732.92",
-      "pl": "-0.5%",
-      "cls": "down"
+      "last": "739.05",
+      "pl": "+0.4%",
+      "cls": "up"
     },
     {
       "t": "NVDA",
       "sym": "NVDA",
       "qty": "0.2432",
       "avg": "205.56",
-      "last": "152.55",
-      "pl": "-25.8%",
+      "last": "156.67",
+      "pl": "-23.8%",
       "cls": "down"
     },
     {
@@ -85,8 +85,8 @@
   "watch": [
     {
       "sym": "AMD",
-      "last": "427.78",
-      "chg": 0.76,
+      "last": "463.70",
+      "chg": 8.4,
       "note": "AI long. BUY-ZONE $470-490 on a pullback (fractional ~$40, never the gap). POSITION INTO Advancing AI 7/22-23; trim BEFORE the event (sell-the-news risk). PT chatter $560-665."
     },
     {
@@ -97,8 +97,8 @@
     },
     {
       "sym": "LMT",
-      "last": "610.65",
-      "chg": 0.79,
+      "last": "599.25",
+      "chg": -1.28,
       "note": "WATCH ONLY. Record contracts (~$10B/2wks) but tape rejects them; peace = headwind; $540 too big for the account. Re-look only if peace collapses (then ITA, not LMT)."
     }
   ],
